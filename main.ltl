@@ -1,0 +1,15 @@
+// lateralus-repl-docker/main.ltl
+//
+// Dockerfile and image for the Lateralus REPL sandbox.
+//
+// This is an early skeleton — contribution is welcome! See the
+// README for build instructions.
+
+import std::io
+import std::fmt
+
+pub fn main(args: [str]) -> Int {
+    io::println("lateralus-repl-docker v0.1.0")
+    io::println("Dockerfile and image for the Lateralus REPL sandbox.")
+    0
+}
